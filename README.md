@@ -81,10 +81,12 @@ The system automatically generates three relational tables in MySQL:
 * **MySQL Connector/J:** JDBC driver included in project dependencies (`pom.xml` / Libraries).
 
 ### Installation & Setup
+
 1. **Start MySQL Server:** Open **XAMPP Control Panel** and start the **MySQL** module.
 2. **Clone the Repository:**
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/Simple-POS-System-Java.git](https://github.com/YOUR_USERNAME/Simple-POS-System-Java.git)
+
+```bash
+git clone [https://github.com/icz-z/Simple-POS-System-Java.git](https://github.com/icz-z/Simple-POS-System-Java.git)
 
 
    Open in NetBeans:
@@ -99,7 +101,7 @@ Run the Application:
 
 Run WelcomeFrame.java as the main entry point. The database, tables, and 4 default products will be created automatically on first run.
 
-Simple-POS-System/
+Simple-POS-System-Java/
 ├── src/
 │   └── com/mycompany/groupobjtest/
 │       ├── WelcomeFrame.java          # Entry point & DB connection check
