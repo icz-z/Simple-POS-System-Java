@@ -56,9 +56,13 @@ The system automatically generates three relational tables in MySQL:
 | :---: | :---: |
 | [screenshots/welcome.png] | [screenshots/main_store.png] |
 
-| Shopping Cart (`CartFrame`) |
-| :---: |
-| [screenshots/cart.png] |
+| Shopping Cart (`CartFrame`) | Checkout: Input Validation |
+| :---: | :---: |
+| [screenshots/cart.png] | [screenshots/checkout_validation.png] |
+
+| Checkout: Card Payment | Checkout: Order Confirmation |
+| :---: | :---: |
+| [screenshots/checkout_card.png] | [screenshots/checkout_success.png] |
 
 | Admin: Product Management (CRUD) | Admin: Saved Orders (`SQL JOIN`) |
 | :---: | :---: |
