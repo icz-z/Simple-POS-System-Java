@@ -37,16 +37,6 @@ The project consists of **13 Java classes** structured across four decoupled lay
 | **Validation** | `InputValidator`, `InvalidInputException` | Custom exception class and centralized input rules for customer contact info and admin product forms. |
 | **GUI (`Swing`)** | `WelcomeFrame`, `MainFrame`, `ProductItemPanel`, `CartFrame`, `CheckoutFrame`, `AdminProductsFrame` | Multi-screen user interface sharing application state (`Cart` and `DatabaseManager`) via constructor reference passing. |
 
-### 📊 UML Diagrams
-
-* **UML Class Diagram:**
-  ![Class Diagram](Diagrams/class_diagram.png)
-* **Screen Navigation Flow:**
-  ![Navigation Diagram](Diagrams/navigation_diagram.png)
-* **Add-to-Cart Flowchart:**
-  ![Add to Cart Flowchart](Diagrams/flowchart_add_to_cart.png)
-
----
 
 ## 🗄️ Database Schema (`pos_system`)
 
@@ -66,7 +56,7 @@ The system automatically generates three relational tables in MySQL:
 | :---: | :---: |
 | ![Welcome Screen](screenshots/welcome.png) | ![Storefront Screen](screenshots/main_store.png) |
 | **Shopping Cart (`CartFrame`)** | **Checkout & Validation (`CheckoutFrame`)** |
-| ![Cart Screen](screenshots/cart.png) | ![Checkout Screen](screenshots/checkout.png) |
+| ![Cart Screen](screenshots/cart.png) |
 | **Admin: Product Management (CRUD)** | **Admin: Saved Orders (`SQL JOIN`)** |
 | ![Admin Products](screenshots/admin_products.png) | ![Admin Orders](screenshots/admin_orders.png) |
 
