@@ -55,8 +55,7 @@ The system automatically generates three relational tables in MySQL:
 | Welcome & DB Status | Storefront (`MainFrame`) |
 | :---: | :---: |
 | ![Welcome Screen](screenshots/welcome.png) | ![Storefront Screen](screenshots/main_store.png) |
-| **Shopping Cart (`CartFrame`)** | **Checkout & Validation (`CheckoutFrame`)** |
-| ![Cart Screen](screenshots/cart.png) |
+| ![Cart Screen](screenshots/cart.png) | **Shopping Cart (`CartFrame`)** |
 | **Admin: Product Management (CRUD)** | **Admin: Saved Orders (`SQL JOIN`)** |
 | ![Admin Products](screenshots/admin_products.png) | ![Admin Orders](screenshots/admin_orders.png) |
 
